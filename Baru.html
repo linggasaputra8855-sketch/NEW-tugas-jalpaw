@@ -1,0 +1,162 @@
+<!DOCTYPE html> <!-- Mendefinisikan tipe dokumen HTML5 -->
+<html lang="id"> <!-- Elemen utama halaman, dengan bahasa Indonesia -->
+ 
+<head>
+  <meta charset="UTF-8"> <!-- Set karakter encoding ke UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsif untuk perangkat mobile -->
+  <title>Rumah Sakit</title> <!-- Judul tab browser -->
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet"> <!-- Import font Poppins -->
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script> <!-- Library ikon Feather -->
+
+  <link rel="stylesheet" href="dia.css"> <!--Link ke file CSS eksternal-->
+  <style>
+    #gatau {
+  max-width: 600px;                 /* Lebar maksimum hasil */
+  margin: 30px auto;                /* Tengah dan jarak dari atas */
+  background-color: #ffffff;        /* Latar putih */
+  border-left: 6px solid #6c63ff;   /* Garis warna di kiri */
+  padding: 20px 30px;               /* Padding dalam */
+  border-radius: 8px;               /* Sudut membulat */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Bayangan halus */
+  color: #333;                      /* Warna teks */
+}
+
+#gatau h2 {
+  margin-top: 0;                    /* Hilangkan margin atas */
+  color: #6c63ff;                   /* Warna judul biru */
+  font-size: 20px;                  /* Ukuran judul */
+  border-bottom: 1px solid #eee;    /* Garis bawah abu muda */
+  padding-bottom: 10px;             /* Jarak ke bawah */
+}
+
+#gatau p {
+  margin: 8px 0;                    /* Jarak atas dan bawah */
+  line-height: 1.5;                 /* Jarak antar baris */
+}
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ==================== Navbar ==================== -->
+  <nav class="navbar"> <!-- Navbar utama -->
+    <a href="#" class="navbar-logo">Rumah Sakit</a> <!-- Logo atau nama merek -->
+
+    <div class="navbar-nav"> <!-- Navigasi halaman -->
+      <a href="Home.html">Home</a> <!-- Link ke halaman Home -->
+      <a href="Tentang Kami.html">Tentang Kami</a> <!-- Link ke halaman Tentang Kami -->
+      <a class="tombol" href="Layanan.html">Layanan</a> <!-- Link ke halaman Layanan -->
+      <a href="Kontak.html">Kontak</a> <!-- Link ke halaman Kontak -->
+      <a href="Raisya.html">Biodata</a> <!-- Link ke halaman Biodata -->
+    </div>
+  </nav>
+
+  <!-- ==================== Formulir ==================== -->
+    <div class="Formulir"> <!-- Container formulir -->
+    <h1 style="text-transform: uppercase; text-align:center;">
+      Formulir Pendaftaran Pasien <!-- Judul utama formulir -->
+    </h1>
+    <script>
+        var yakin= confirm("apakah kamu yakin ingin membuka form di page ini ?");
+        
+        if (yakin) {
+            alert('selamat membuat form sendiri');
+        } else {
+        window.location = "https://id.m.wikipedia.org/wiki/Bima_Sakti";
+        }
+        </script>
+
+    <!-- Form input -->
+     <form id="FormSaya">
+      <!-- <label>Nama Kamu:</label> -->
+      <script>
+        var nama = prompt("Apa yang Mau Kamu Minta ?", "(Nama Lengkap :)");
+        document.write("<p><b>"+ nama +"</b></p><br>");
+    </script>
+      <input type="text" id="saya" required>
+      <script>
+        var pohon = prompt("Apa yang Mau Kamu Minta ?", "(umur :)");
+        document.write("<p><b>"+ pohon +"</b></p><br>");
+    </script>
+      <input type="text" id="kursi" required>
+      <script>
+        var rumah = prompt("Apa yang Mau Kamu Minta ?", "(Alamat :)");
+        document.write("<p><b>"+ rumah +"</b></p><br>");
+    </script>
+      <input type="text" id="meja" required>
+        <script>
+        var pondok = prompt("Apa yang Mau Kamu Minta ?", "(Tanggal Lahir :)");
+        document.write("<p><b>"+ pondok +"</b></p><br>");
+    </script>
+      <input type="text" id="tablet" required>
+        <script>
+        var kutilang = prompt("Apa yang Mau Kamu Minta ?", "(status :)");
+        document.write("<p><b>"+ kutilang +"</b></p><br>");
+    </script>
+      <input type="text" id="hp" required>
+      <script>
+        var buah = prompt("Apa yang Mau Kamu Minta ?", "(No Handphone :)");
+        document.write("<p><b>"+ buah +"</b></p><br>");
+    </script>
+      <input type="text" id="apel" required>
+      <script>
+        var sayuran = prompt("Apa yang Mau Kamu Minta ?", "(Kota kelahiran :)");
+        document.write("<p><b>"+ sayuran +"</b></p><br>");
+    </script>
+      <input type="text" id="bayem" required>
+      <script>
+        var tahu = prompt("Apa yang Mau Kamu Minta ?", "(Makanan favorite :)");
+        document.write("<p><b>"+ tahu +"</b></p><br>");
+    </script>
+      <input type="text" id="tempe" required>
+      <button type="submit">Kirim</button>
+     </form>
+     <!-- Form dengan ID 'formPasien' -->
+
+  </div>
+
+  <!-- ==================== Hasil Output ==================== -->
+  <div id="gatau" style="display:none;"></div> <!-- Container untuk menampilkan hasil input -->
+
+  <!-- ==================== Script JavaScript ==================== -->
+  <script>
+    const form = document.getElementById("FormSaya"); // Ambil elemen form
+    const hasil = document.getElementById("gatau"); // Ambil elemen hasil
+
+    form.addEventListener("submit", function(dahtau) {
+      dahtau.preventDefault(); // Mencegah halaman reload saat form disubmit
+
+      // Ambil nilai dari semua input
+      const aku = document.getElementById("saya").value;
+      const aca = document.getElementById("kursi").value;
+      const zalfa = document.getElementById("meja").value;
+      const upin = document.getElementById("tablet").value;
+      const ipin = document.getElementById("hp").value;
+      const botak = document.getElementById("apel").value;
+      const tanah = document.getElementById("bayem").value;
+      const kasur = document.getElementById("tempe").value;
+      
+      // Tampilkan data dalam elemen hasil
+      hasil.style.display = "block"; // Tampilkan elemen yang awalnya disembunyikan
+      hasil.innerHTML = `
+        <h2>DATA PRIBADI</h2>
+        <p><b>${nama} </b> ${aku}</p>
+        <p><b>${pohon} </b> ${aca}</p>
+        <p><b>${rumah} </b> ${zalfa}</p>
+        <p><b>${pondok} </b> ${upin}</p>
+        <p><b>${kutilang} </b> ${ipin}</p>
+        <p><b>${buah} </b> ${botak}</p>
+        <p><b>${sayuran} </b> ${tanah}</p>
+        <p><b>${tahu} </b> ${kasur}</p>
+      `;
+    });
+  </script>
+
+
+</body>
+</html>
